@@ -1,100 +1,50 @@
-🛒 Retail Sales Analysis – Power BI
-📊 Project Overview
+# AuraRetail AI - The Autonomous Retail Engine
 
-This project focuses on analyzing retail sales data using Microsoft Power BI to uncover insights related to sales performance, customer behavior, and product trends. The interactive dashboard helps stakeholders make data-driven decisions by visualizing key metrics clearly and effectively.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-🎯 Objectives
+AuraRetail AI is a zero-cost, fully autonomous AI agent company designed to maximize retail revenue through intelligent, data-driven orchestration. It transforms raw retail data into high-impact autonomous actions.
 
-Analyze overall sales performance
+## 🚀 Vision
+To build the world's most accessible "Retail-in-a-Box" AI that operates with zero human overhead and zero upfront costs.
 
-Identify top-performing products and categories
+## 🧠 Core Capabilities
+- **Predictive Inventory**: Stop stockouts before they happen.
+- **Dynamic Pricing**: Capture maximum value on high-demand items.
+- **Autonomous Marketing**: Clear slow-moving stock with targeted growth initiatives.
+- **Revenue Orchestrator**: A fully autonomous main loop that analyzes and executes business logic.
 
-Understand sales trends over time
+## 🛠️ Getting Started (Zero Cost)
 
-Compare regional and store-level performance
+### 1. Prerequisites
+- Python 3.8+
+- Pandas
 
-Provide actionable business insights through dashboards
+```bash
+pip install pandas
+```
 
-🧰 Tools & Technologies
+### 2. Generate Your Data Environment
+If you don't have a dataset yet, use our synthetic generator to see AuraRetail in action:
+```bash
+python3 scripts/generate_data.py
+```
 
-Power BI Desktop
+### 3. Launch the Autonomous Agent
+Start the engine to analyze your data and generate a prioritized action log:
+```bash
+export PYTHONPATH=$PYTHONPATH:$(pwd)/src
+python3 src/main.py
+```
 
-Microsoft Excel / CSV (data source)
-
-DAX (basic measures & calculations)
-
-📁 Dataset
-
-The dataset includes retail sales information such as:
-
-Order Date
-
-Product Category & Sub-Category
-
-Sales Revenue
-
-Quantity Sold
-
-Region / Store
-
-Customer Details
-
-📌 Note: The dataset used is for educational/analytical purposes.
-
-📈 Dashboard Features
-
-Total Sales & Revenue KPIs
-
-Monthly & Yearly Sales Trends
-
-Top Products and Categories
-
-Regional Sales Comparison
-
-Interactive Filters & Slicers
-
-🖼️ Dashboard Preview
-
-
+## 📊 Dashboard Preview
+*AuraRetail AI integrates with existing BI tools like Power BI to visualize autonomous performance.*
 
 <img width="1189" height="646" alt="image" src="https://github.com/user-attachments/assets/304c2790-e1df-4e8f-9e5d-16a94a4d69be" />
 
-🚀 How to Use
+## 💰 Revenue Model
+AuraRetail AI follows an **Open Core + Performance Commission** model. We only win when you win.
+- **Free**: Core autonomous engine.
+- **Pro**: Advanced LLM integration and direct API execution (Coming Soon).
 
-Download or clone this repository
-
-Open the .pbix file using Power BI Desktop
-
-Refresh data (if applicable)
-
-Explore the interactive dashboards
-
-📌 Key Insights
-
-Certain product categories consistently outperform others
-
-Sales show seasonal trends across months
-
-A small number of products contribute to a large share of revenue
-
-🔮 Future Improvements
-
-Add profit and cost analysis
-
-Include customer segmentation
-
-Connect to a live database
-
-Enhance visuals with advanced DAX measures
-
-📄 License
-
-This project is open-source and available under the MIT License.
-
-🙌 Acknowledgments
-
-Power BI Community
-
-Open-source datasets
-
-Learning resources and tutorials
+## 📄 License
+This project is licensed under the MIT License.
